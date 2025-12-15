@@ -1,7 +1,7 @@
 import emoji
 
 def clean_review_text(review):
-    
+
     # Covert text to lowercase
     review = review.lower() 
 
